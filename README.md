@@ -1,0 +1,38 @@
+## Hi, I'm citrahidayat96 👋
+
+Keeping production simple, observable, and easy to roll back. Based in Denpasar.
+
+<table>
+<tr>
+<td valign="top" width="58%">
+
+- 📝 I keep notes about serverless and edge compute
+- 🤝 Open to collaborating on open-source projects
+- 🚀 Interested in indie web projects
+- 🎯 Thinking about pragmatic development
+
+![NITRO](https://img.shields.io/badge/NITRO-a855f7?style=for-the-badge) ![PINIA](https://img.shields.io/badge/PINIA-a855f7?style=for-the-badge) ![UNOCSS](https://img.shields.io/badge/UNOCSS-a855f7?style=for-the-badge) ![NUXT](https://img.shields.io/badge/NUXT-a855f7?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=citrahidayat96&theme=dracula" alt="citrahidayat96 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=citrahidayat96&theme=dracula" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=citrahidayat96&theme=shades-of-purple&hide_border=true&background=0D1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" alt="citrahidayat96 streak" />
+
+#### Currently
+
+- 🎮 retro games when the build breaks
+- 📥 slowly emptying the unread tab pile
+- 🍜 hunting for the best noodles nearby
+
+---
+
+![Followers](https://img.shields.io/github/followers/citrahidayat96?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40CITRAHIDAYAT96-a855f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/citrahidayat96)
+
+<sub>Drop a note if you are working on something similar.</sub>
